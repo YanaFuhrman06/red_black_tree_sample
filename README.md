@@ -1,4 +1,4 @@
-# P101 Binary Search Tree (CS 400)
+# Binary Search Tree
 
 **Course:** CS 400 – Spring 2025  
 **Lecturer:** Florian Heimerl  
